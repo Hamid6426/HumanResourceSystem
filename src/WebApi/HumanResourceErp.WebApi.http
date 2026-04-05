@@ -1,0 +1,6 @@
+@HumanResourceErp.WebApi_HostAddress = http://localhost:5008
+
+GET {{HumanResourceErp.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

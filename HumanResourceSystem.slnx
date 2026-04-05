@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="
+  .Application/HumanResourceErp.Application.csproj" />
+  <Project Path="HumanResourceErp.Domain/HumanResourceErp.Domain.csproj" />
+  <Project Path="HumanResourceErp.Infrastructure/HumanResourceErp.Infrastructure.csproj" />
+  <Project Path="HumanResourceErp.UnitTest/HumanResourceErp.UnitTest.csproj" />
+  <Project Path="HumanResourceErp.WebApi/HumanResourceErp.WebApi.csproj" />
+</Solution>

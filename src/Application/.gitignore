@@ -1,0 +1,14 @@
+# Build outputs
+bin/
+obj/
+
+# Test artifacts
+TestResults/
+coverage/
+coverage.*
+
+# User/IDE files
+*.user
+*.rsuser
+*.suo
+*.cache

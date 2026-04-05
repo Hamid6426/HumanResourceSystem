@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ali project\\NeptuneEHSS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BDCEB576-19A8-72D7-40F0-C193256C8DAB}|NeptuneEHSS.Application\\NeptuneEHSS.Application.csproj|d:\\ali project\\neptuneehss\\neptuneehss.application\\neptuneehss.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BDCEB576-19A8-72D7-40F0-C193256C8DAB}|NeptuneEHSS.Application\\NeptuneEHSS.Application.csproj|solutionrelative:neptuneehss.application\\neptuneehss.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E20A51B9-D115-273D-A9CB-74D05CEA94A1}|NeptuneEHSS.UnitTest\\NeptuneEHSS.UnitTest.csproj|d:\\ali project\\neptuneehss\\neptuneehss.unittest\\neptuneehss.unittest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E20A51B9-D115-273D-A9CB-74D05CEA94A1}|NeptuneEHSS.UnitTest\\NeptuneEHSS.UnitTest.csproj|solutionrelative:neptuneehss.unittest\\neptuneehss.unittest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF75E273-E244-C817-FF3B-FE7913F56F58}|NeptuneEHSS.WebApi\\NeptuneEHSS.WebApi.csproj|d:\\ali project\\neptuneehss\\neptuneehss.webapi\\neptuneehss.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BF75E273-E244-C817-FF3B-FE7913F56F58}|NeptuneEHSS.WebApi\\NeptuneEHSS.WebApi.csproj|solutionrelative:neptuneehss.webapi\\neptuneehss.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NeptuneEHSS.UnitTest.csproj",
+              "DocumentMoniker": "D:\\Ali project\\NeptuneEHSS\\NeptuneEHSS.UnitTest\\NeptuneEHSS.UnitTest.csproj",
+              "RelativeDocumentMoniker": "NeptuneEHSS.UnitTest\\NeptuneEHSS.UnitTest.csproj",
+              "ToolTip": "D:\\Ali project\\NeptuneEHSS\\NeptuneEHSS.UnitTest\\NeptuneEHSS.UnitTest.csproj",
+              "RelativeToolTip": "NeptuneEHSS.UnitTest\\NeptuneEHSS.UnitTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-27T21:31:42.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NeptuneEHSS.Application.csproj",
+              "DocumentMoniker": "D:\\Ali project\\NeptuneEHSS\\NeptuneEHSS.Application\\NeptuneEHSS.Application.csproj",
+              "RelativeDocumentMoniker": "NeptuneEHSS.Application\\NeptuneEHSS.Application.csproj",
+              "ToolTip": "D:\\Ali project\\NeptuneEHSS\\NeptuneEHSS.Application\\NeptuneEHSS.Application.csproj",
+              "RelativeToolTip": "NeptuneEHSS.Application\\NeptuneEHSS.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-27T21:41:04.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NeptuneEHSS.WebApi.csproj",
+              "DocumentMoniker": "D:\\Ali project\\NeptuneEHSS\\NeptuneEHSS.WebApi\\NeptuneEHSS.WebApi.csproj",
+              "RelativeDocumentMoniker": "NeptuneEHSS.WebApi\\NeptuneEHSS.WebApi.csproj",
+              "ToolTip": "D:\\Ali project\\NeptuneEHSS\\NeptuneEHSS.WebApi\\NeptuneEHSS.WebApi.csproj",
+              "RelativeToolTip": "NeptuneEHSS.WebApi\\NeptuneEHSS.WebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-27T21:30:19.179Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

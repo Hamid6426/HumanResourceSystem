@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch WebApi (http)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/HumanResourceErp.WebApi/bin/Debug/net10.0/HumanResourceErp.WebApi.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/HumanResourceErp.WebApi",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5008"
+      }
+    },
+    {
+      "name": "Launch WebApi (https profile)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/HumanResourceErp.WebApi/bin/Debug/net10.0/HumanResourceErp.WebApi.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/HumanResourceErp.WebApi",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "https://localhost:7190;http://localhost:5008"
+      }
+    },
+    {
+      "name": "Attach to .NET process",
+      "type": "coreclr",
+      "request": "attach"
+    }
+  ]
+}
